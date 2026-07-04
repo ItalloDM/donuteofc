@@ -1,0 +1,684 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend:wght@100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Chango&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Shadows+Into+Light&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bungee&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend:wght@100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sniglet:wght@400;800&family=Titan+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+
+body{
+    font-size: 16px;
+    background-color: rgb(243, 228, 201);
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+}
+
+/*-------------intro---------------*/
+
+.intro{
+    width: 100%;
+    height: 12em;
+    background-color: #bb511b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.intro img:hover{
+    border: 0.3em double white;
+    padding: 0.5em;
+    border-radius: 100%;
+}
+.introducao{
+    height: 35em;
+    width: 100%;
+}
+    
+.introducao p,
+.introducao h1{
+    width: 70%;
+    color: #722701;
+    font-size: 2em;
+    font-family: lexend;
+    text-align: center;
+    margin: auto;
+    margin-top: 1em;
+}
+
+.introducao h1{
+    font-size: 5em;
+}
+
+
+/*-----------------------------------*/
+
+/*-------------cabecalho---------------*/
+
+#icons{
+    display: none;
+}
+.cabecalho {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    font-family: lexend;
+    height: 8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #bb511b;
+    font-size: 1.2em;
+}
+
+#carouselExampleCaptions{
+    margin-top: 11.5em;
+}
+
+.logotipo img{
+    display: block;
+    height: auto;
+    max-width: 100%;
+    margin-right: 1.5em;
+
+}
+
+.cabecalho li {
+    text-align: center;
+    margin-right: 2em;
+    height: 100%;
+    width: auto;
+}
+
+.cabecalho ul {
+    list-style: none; 
+    display: flex;
+    margin: 0em;
+    padding: 0;
+}
+
+
+.cabecalho a {
+    font-family: sniglet;
+    color: #722701;
+    text-decoration: none;
+    font-size: 2em;
+}
+
+@media screen and (min-width: 780px) and (hover: hover){
+.cabecalho a:hover{ 
+    border-bottom: 0.1em solid white;
+    padding-bottom: 0.2em;
+    color: white; 
+    transition: all 0.5s ease-in-out;
+}
+}
+/*---------------------------------------*/
+
+
+/*-------------------sobre----------------*/
+
+.sobre {
+    border-top: 2px solid rgba(114, 39, 1, .2);
+    border-bottom: 2px solid rgba(114, 39, 1, .2);
+    box-shadow: 0 0 4em rgba(114, 39, 1, .2);
+    height: 55em;
+    align-items: center;
+    justify-content:center;
+}
+
+#junto{
+    display: inline-flex;
+    margin: 7em 14%;
+}
+
+.rosca img {
+   width: 30em;
+   height: 40em;
+   border-radius: 15%;
+}
+
+.info {
+    margin: auto 0em auto 3em;
+    text-align: center;
+    font-family: Sniglet;
+    font-size: 2.5em;
+    width: 20em;
+    height: 11em;
+    color: #722701;
+
+}
+
+.info p{
+    width: 100%;
+}
+
+#visaoaotodo{
+    height: 50em;
+}
+#visao{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 35em;
+    min-width: 90%;
+    margin: 14% auto;
+}
+
+.vcard img{
+    border-radius: 20%;
+    border: 0.2em solid #bb511b;
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+
+#sobre .vcard1{
+    text-align: center;
+}
+
+.vcard p, h2{
+   color: #7a2e07;
+   font-family: sniglet;
+   font-size: 1.5em;
+
+}
+.vcard h2{
+    color: #bb511b;
+    font-weight: bold;
+}
+.vcard{
+    padding: 1em;
+    height: 90%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 2em;
+    box-shadow: 0 0 10em rgba(114, 39, 1, .2);
+}
+.vcard2,
+.vcard3{
+    margin-left: 1em;
+}
+/*-------------------------------------------*/
+
+
+/*------------------cardapio-----------------*/
+
+.cardápio{
+    margin-top: 4.5em;
+    margin-bottom: 10em;
+    display: flex;
+    justify-content:space-evenly;
+}
+
+.card{
+    height: 35.7em;
+    display: inline-block;
+    padding: 3em;
+    box-shadow: 0 0 4em rgba(114, 39, 1, .2)
+}
+@media screen and (min-width: 780px) and (hover: hover){
+.card:hover{
+    transform: scale(1.1);
+    border: 0.1em solid #722701;
+    border-radius: 2em;
+    transition: all 0.5s ease-in-out;
+}
+.img img:hover{
+    border-radius: 1.2em;
+    transition: all 0.5s ease-in-out;
+}
+}
+.infocard > p,
+.infocard > h2{
+    font-family: sniglet;
+    font-size: 2em;
+    margin: 0em;
+    text-align: center;
+}
+
+#preço{
+    background-color: #722701;
+    border-radius: 1.2em;
+    color: white;
+    width: 50%;
+    margin:auto;
+}
+
+.infocard{
+    margin-top: 0em;
+}
+
+.img img{
+    width: 22em;
+    height: 26em;
+}
+
+
+/*---------------------------------------*/
+
+/*------------------menu-----------------*/
+
+.titulocardapio,
+.titulomenu{
+    margin-top: 5em;
+    margin-bottom: 2em;
+    font-size: 3em;
+    font-family: sniglet;
+    font-weight:500;
+    color: #722701;
+    text-align: center;
+}
+
+#menu1, #menu2, #menu3, #menu4, #menu5, #menu6, #menu7{
+    margin: 10em 4em;
+    padding: 2em;
+    border: 0.5em solid #722701;
+    border-radius: 1.2em;
+}
+
+.menucard{
+    height: 30.1em;   
+    display: flex;
+}
+
+.menucard p {
+    font-size: 1.3em;
+    font-family: sniglet;
+    margin: 0em;   
+}
+
+.menucard h1{
+    font-family: sniglet;
+    color: #722701;
+    margin: 0;
+}
+
+.menuinfo{
+    text-align: center;
+    font-size: 2em;
+    display: inline-block;
+    margin: 1em 2em;
+    border: 0.3em solid #722701;
+    border-radius: 1.2em;
+    
+}
+
+#preçomenu p{
+    margin-top: 0.5em;
+    border-radius: 1.2em;
+    display: inline-block;
+    padding: 0.2em;
+    background-color: #bb511b;
+    color: white;
+}
+
+.menucard img{
+    border-radius: 1.2em;
+    margin: 0;
+    width: 26em;
+    height: 30em;
+}
+
+
+
+
+/*------------------menu-----------------*/
+
+
+/*-----------------rodapé-------------------*/
+
+footer{
+    width: 100%;
+    background-color: #bb511b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    height: 20em;
+    
+}
+
+
+.logofooter img {
+    display: block;
+    height: 100%;
+    width: auto;
+    margin-left: 6em;
+}
+
+.devs{
+    display: block;
+    text-align: center;
+    background-color: #a23905;
+    height: 3em;
+}
+.devs p{
+    margin-top: 0em;
+    font-family: sniglet;
+    font-size: 1.3em;
+    padding: 0.3em;
+    
+}
+
+.adress {
+    font-family: sniglet;
+    margin-top: 6em;
+    width: 60em;
+    height: 9em;
+    padding: 0;
+    
+}
+
+.adress li{
+    font-size: 1.5em;
+    height: 100%;
+    width: auto;
+    padding: 0;
+}
+
+/*------------------------------------------*/
+
+/*-----------------login-------------------*/
+
+.caixa{
+    font-family: sniglet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(243, 228, 201);
+    
+}
+
+form h1{
+    font-size: 3em;
+    text-align: center;
+}
+
+form{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(114, 39, 1, .2);
+    border-radius: 1.2em;
+    color: #722701;
+    padding: 2em 2.5em;
+    box-shadow: 0 0 0.4em rgba(114, 39, 1, .2);
+}
+
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 4em;
+    margin: 2em 0;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(114, 39, 1, .2);
+    border-radius: 1.5em;
+    outline: none;
+    font-size: 1.1em;
+    color: #722701;
+}
+
+.input-box input::placeholder{
+    color: #722701;
+}
+
+.input-box i{
+    position: absolute;
+    right: 20px;
+    font-size: 20px;
+    transform: translateY(-50%);
+    top: 50%;
+}
+.lembre{
+    display: flex;
+    justify-content: space-between;
+    margin: -0.9em 0 0.9em;
+}
+.lembre label input{
+    accent-color: white;
+    margin-right: 5px;
+}
+.lembre a{
+    text-decoration: none;
+    color: #722701;
+}
+.lembre a:hover{
+    text-decoration: underline;
+}
+.login{
+    width: 100%;
+    height: 4em;
+    background-color: white;
+    border: none;
+    border-radius: 1.2em;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #722701;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(114, 39, 1, .2);
+}
+.login:hover{
+    background-color: transparent;
+    border: 2px solid rgba(114, 39, 1, .2); 
+    transition: 0.5s;
+
+}
+/*-----------------------------------------*/
+
+/*-------------responsividade--------------*/
+
+@media screen and (max-width:950px){
+    .cabecalho{
+        display: block;
+        margin-left: auto;
+        height: 12em;
+    }
+
+    .logotipo img{
+        margin: auto;
+    }
+
+    .cabecalho li{
+        width: 100%;
+        margin-left: 1em;
+    }
+
+    #carouselExampleCaptions{
+    margin-top: 15.5em;
+    }
+}
+@media screen and (max-width:467px){
+    .card{
+        transform: scale(0.8);
+    }
+
+    #visao{
+        font-size: 0.8em;
+    }
+    .rosca img{
+        width: 50%;
+        height: 50%;
+        margin-left: 5em;
+    }
+    .devs{
+        font-size: 0.7em;
+    }
+}
+
+@media screen and (max-width:608px){
+    .info{
+        font-size: 1.9em;
+    }
+    #visaoaotodo{
+        height: 110em;
+    } 
+    .vcard{
+        height: auto;
+    }
+    .vcard1{
+        margin-top: 15%;
+        margin-bottom: 70%;
+    }
+    .vcard p, h2{
+        font-size: 1.4em;
+    }
+    #junto p{
+        font-size: 0.9em;
+    }
+    
+    .adress{
+        display: none;
+    }
+    .logofooter{
+        margin-left: -15%;
+    }
+}
+
+@media screen and (max-width:860px){
+    .cabecalho li{
+        margin-left: -1em;
+    }
+    .cabecalho ul{
+        margin-right: -3em;
+    }
+
+    #visao{
+        height: 120em;
+    }
+    .devs{
+        height: 6em;
+    }
+
+}
+
+@media screen and (max-width:780px){
+    .rosca{
+        margin-bottom: 14em;
+    }
+  
+    .info{
+        width: 98%;
+        height: 90%;
+    }
+
+    .link{
+        display: none;
+    } 
+
+    #icons{
+        display: inline-block;
+    }
+
+    .cabecalho li{
+        text-align: center;
+        margin: auto;
+    }
+    .cabecalho ul{
+        margin:auto;
+    }
+
+    .cabecalho li{
+        padding: 0.3em;
+        width: 3.5em;
+        border-radius: 2em;
+        box-shadow: 0 0 4em rgba(114, 39, 1, .3);
+    }
+
+}
+
+@media screen and (max-width:1625px){
+    #junto{
+    margin: 7em 6%;
+    }
+}
+
+@media screen and (max-width:1488px){
+    .sobre{
+        height: 54em;
+    }
+    #junto{
+        margin: 7em 0;
+        width: 100%;
+    }
+    
+    .rosca{
+        width: 30.1em;
+        margin-left: 2em;
+    }
+    .info{
+        margin: 1em auto 0em;
+    }
+
+    #visao{
+        height: 90em;
+        display: block;
+        margin: 6em auto;
+    }
+    #visaoaotodo{
+        height: 90em;
+    }
+    .vcard{
+        width: 70%;
+        height: 25em;
+        margin: auto;
+    }
+    .vcard2{
+        margin-top: 1em;
+        margin-bottom: 1em;
+    }
+
+}
+@media screen and (max-width:1039px){
+    #visaoaotodo{
+        height: 110em;
+    }
+    #visao{
+       height: 107em;
+    }
+    .vcard{
+        height: 35em;
+    }
+    #junto{
+        display: block;
+    }
+    .sobre{
+        height: 84em;
+    }
+    .rosca{
+        margin: auto;
+    }
+}
+@media screen and (max-width:1262px){
+    .titulocardapio{
+        margin-bottom: 2em;
+    }
+    .cardápio{
+        flex-direction: column;
+        margin-bottom: 0em;
+        margin-top: 0em;
+    }
+    .card{ 
+        
+        margin-bottom: 5em;
+    }
+    .img{
+        display: flex;
+        justify-content: center; 
+        align-items: center;        
+    }
+}
+@media screen and (max-width:504px){
+    .titulocardapio{
+        margin-top: 10em;
+        font-size: 2em;
+    }
+}
